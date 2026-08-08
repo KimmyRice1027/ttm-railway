@@ -1,0 +1,6 @@
+pytelegrambotAPI
+aiohttp
+opencv-python-headless
+ddddocr
+numpy
+aiofiles
